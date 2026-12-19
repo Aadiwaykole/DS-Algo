@@ -1,26 +1,32 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-    int digit = 0; 
-        long long  reverse = 0; 
-        int original = x ; 
+    // int digit = 0; 
+    //     long long  reverse = 0; 
+    //     int original = x ; 
 
-        if(x <0 )return false; 
+    //   if(x<0){
 
-        while(x != 0){
+    //     return false;
 
-            digit = x%10; 
+    //   }
 
-            reverse = reverse* 10 + digit ; 
+    //   while(x!=0){
+    //     int digit = x%10; 
 
-            x = x/10; 
-        }
+    //     reverse = reverse * 10 +digit ; 
 
-        if(reverse == original){
-            return true; 
-        }
+    //     x = x/10; 
+    //   }
 
+    //     return original == reverse; 
 
-        return false; 
+    string s = to_string(x);
+
+    string rev = s; 
+
+    reverse(rev.begin(), rev.end()); 
+
+    return rev== s; 
     }
 };
